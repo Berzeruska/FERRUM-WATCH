@@ -1,0 +1,6 @@
+rust-analyser/target/
+__pycache__/
+*.pyc
+data/logs.json.tmp
+data/dashboard.html
+reports/
